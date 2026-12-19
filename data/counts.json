@@ -1,0 +1,10 @@
+{
+  "case": 290,
+  "catalog_version": 1,
+  "groups": ["A", "B", "C", "D", "U"],
+  "total": 126,
+  "totals": [54, 46, 4, 2, 20],
+  "discovery": 13,
+  "overlap": 11,
+  "outside_floor": [51, 43, 1, 0, 0]
+}

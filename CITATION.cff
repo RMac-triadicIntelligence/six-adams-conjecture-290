@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this analysis and the Claude Conjectures catalog entry separately."
+title: "Fourth-group study overlap and Six Adams search in Claude Conjectures 290"
+type: software
+version: "1.1.0"
+date-released: 2026-12-19
+authors:
+  - family-names: McMurray
+    given-names: Rusty Williams

@@ -1,0 +1,7 @@
+model,tables,D_outside_0,D_outside_1,D_outside_2
+base,192,64,64,64
+ABC outside exact,3,1,1,1
+U overlap zero,1,1,0,0
+D overlap positive,128,64,64,0
+drop ABC floors,695,185,230,280
+drop ABC floors and U overlap zero,135,40,45,50
