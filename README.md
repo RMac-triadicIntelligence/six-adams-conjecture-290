@@ -33,6 +33,23 @@ All six numerical learners searched the same 192 possible tables. At the planned
 
 In the exploratory extension, full sharing took **38.2% fewer moves** than using each learner’s latest table. Allowing each member to revisit only its own archive was slightly faster still. The results support returning to earlier states with a rule that favors less-used starting points. A separate advantage from learning whom to ask remains unproven.
 
+### Learned moves compared with random moves
+
+The public data also hold a like-for-like comparison of learned moves with random moves: same starting rule, same personal credit.
+
+| Own latest table, personal credit | Mean moves to find all 192 tables |
+|---|---:|
+| Learned moves (`solo`) | 3,046.66 |
+| Random moves (`uniform`) | 4,222.55 |
+
+Learned moves needed 1,176 fewer on average, or 27.8%. They finished first in 153 of 192 pairs. The 95% interval over the 96 suites is 903 to 1,449.
+
+Three limits belong beside it:
+
+1. The completion-time test was exploratory.
+2. At the planned check of 192 moves there was no clear difference (0.67 tables, −0.82 to +2.14).
+3. Once members may return to any archive, the gap falls to 59 moves and the interval includes zero.
+
 ## Replay the first shared trial
 
 Download this project and open [ChatGPTSix_Adams_290_Replay.html](ChatGPTSix_Adams_290_Replay.html) in a browser. The slider follows the 1,750 moves of the first mixed-start shared trial. It displays a single example. The comparison table above averages all 192 matched starts.
